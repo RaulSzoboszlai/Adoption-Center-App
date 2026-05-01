@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<HBox prefHeight="650.0" prefWidth="950.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="centru_adoptie.controllers.SignupController">
+    <children>
+        <AnchorPane prefHeight="650.0" prefWidth="330.0" style="-fx-background-color: #16706c;">
+            <children>
+                <ImageView fitHeight="150.0" fitWidth="219.0" layoutX="85.0" layoutY="175.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../images/dog-cat-login-removebg-preview.png" />
+                    </image>
+                </ImageView>
+                <Label layoutX="76.0" layoutY="325.0" text="Centru de Adoptie" textFill="white">
+                    <font>
+                        <Font name="Arial Black" size="18.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+        <AnchorPane prefHeight="650.0" prefWidth="620.0" style="-fx-background-color: #F2F0EF;">
+            <children>
+                <Label layoutX="165.0" layoutY="101.0" prefHeight="44.0" prefWidth="290.0" text="Pagina Sign Up!">
+                    <font>
+                        <Font name="Arial Black" size="30.0" />
+                    </font>
+                </Label>
+                <Label fx:id="errorLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="118.0" layoutY="542.0" prefHeight="54.0" prefWidth="334.0" textAlignment="CENTER" textFill="red" wrapText="true" />
+                <Label layoutX="126.0" layoutY="273.0" text="Email">
+                    <font>
+                        <Font name="Arial Black" size="18.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="emailField" layoutX="270.0" layoutY="271.0" promptText="Email...">
+                    <font>
+                        <Font name="Arial" size="16.0" />
+                    </font>
+                </TextField>
+                <Label layoutX="122.0" layoutY="335.0" text="Parola">
+                    <font>
+                        <Font name="Arial Black" size="18.0" />
+                    </font>
+                </Label>
+                <PasswordField fx:id="parolaField" layoutX="270.0" layoutY="333.0" promptText="Parola...">
+                    <font>
+                        <Font name="Arial" size="16.0" />
+                    </font>
+                </PasswordField>
+                <Button layoutX="196.0" layoutY="468.0" mnemonicParsing="false" onAction="#handleRegister" prefHeight="32.0" prefWidth="178.0" style="-fx-background-color: #16706c; -fx-cursor: hand;" text="Sign Up" textFill="white">
+                    <font>
+                        <Font name="Arial Black" size="14.0" />
+                    </font>
+                </Button>
+                <Label layoutX="203.0" layoutY="521.0" text="Ai deja cont?">
+                    <font>
+                        <Font name="Arial" size="14.0" />
+                    </font>
+                </Label>
+                <Button layoutX="310.0" layoutY="516.0" mnemonicParsing="false" onAction="#handleBackToLogin" style="-fx-background-color: transparent; -fx-cursor: hand;" text="Log in!" textFill="#16706c" underline="true">
+                    <font>
+                        <Font name="Arial Black" size="12.0" />
+                    </font>
+                </Button>
+            <Label layoutX="125.0" layoutY="214.0" text="Nume">
+               <font>
+                  <Font name="Arial Black" size="18.0" />
+               </font>
+            </Label>
+            <TextField fx:id="numeField" layoutX="270.0" layoutY="212.0" promptText="Nume complet...">
+               <font>
+                  <Font name="Arial" size="16.0" />
+               </font>
+            </TextField>
+            <Label layoutX="64.0" layoutY="384.0" prefHeight="54.0" prefWidth="178.0" text="Confirmare parola" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font name="Arial Black" size="18.0" />
+               </font>
+            </Label>
+            <PasswordField fx:id="confirmareParolaField" layoutX="270.0" layoutY="396.0" promptText="Confirmare parola...">
+               <font>
+                  <Font name="Arial" size="16.0" />
+               </font>
+            </PasswordField>
+            </children>
+        </AnchorPane>
+    </children>
+</HBox>
